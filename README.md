@@ -37,7 +37,10 @@ memory（SQLite + FTS5：episodes / facts / bond / daily）
 
 ## 文档导览
 
-见 **[`docs/INDEX.md`](docs/INDEX.md)**（按任务查：架构 / 硬件预算 / 安全 / 记忆 / 评测 / 踩坑）。
+见 **[`docs/INDEX.md`](docs/INDEX.md)**（按任务查：架构 / 硬件预算 / 安全 / 记忆 / 评测 / 踩坑 / 训练）。
+
+**训练与未公开内容**：[`docs/TRAINING.md`](docs/TRAINING.md) —— 三条 LoRA（音色 / 工具调用 / 安全）的复现步骤、
+实测数据、评测方法，以及**没有放出来的东西**（音色语料/权重、人格、记忆、训练数据、第三方 Skills 等）及原因。
 
 ## 许可证与声明
 

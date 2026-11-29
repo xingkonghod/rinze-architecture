@@ -12,6 +12,7 @@
 | 看记忆系统怎么设计 | [ARCHITECTURE.md](ARCHITECTURE.md) §3 | 四层记忆 + SQLite schema + 召回预算 |
 | 看评测/指标方法 | [CLICK-ACCURACY.md](CLICK-ACCURACY.md) / [FINDINGS.md](FINDINGS.md) | 点击命中、视觉延迟、端到端 |
 | 看踩坑与决策历史 | [HISTORY.md](HISTORY.md) / [NOTES-e5.md](NOTES-e5.md) / [CHANGELOG.md](CHANGELOG.md) | 蓝屏/显存/工具调用/prompt 格式 |
+| **看训练怎么做 / 哪些没放出来** | **[TRAINING.md](TRAINING.md)** | 音色 LoRA / 工具调用 LoRA / 安全 LoRA 的复现步骤 + 未公开资产清单 + 评测方法 |
 | 看后续计划 | [PLAN.md](PLAN.md) / [TODO-MASTER.md](TODO-MASTER.md) | 训练与能力建设 |
 | 看论文归档 | [PAPERS.md](PAPERS.md) / [PAPERS-METHODS.md](PAPERS-METHODS.md) / [RESEARCH-2024-2026.md](RESEARCH-2024-2026.md) | 按“用在哪”归档 + 读后结论 |
 | 参与开发 | [DEVELOPMENT.md](DEVELOPMENT.md) | 目录结构、测试、脚本、红线 |
