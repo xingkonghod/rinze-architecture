@@ -1,0 +1,44 @@
+{
+  "brain": {
+    "port": 11500,
+    "route": "auto",
+    "keepAlive": "5m"
+  },
+  "local": {
+    "model": "Qwen3-14B-Instruct-Q4_K_M",
+    "visionModel": "qwen3-vl:4b-instruct-q4_K_M",
+    "llamacpp": "http://127.0.0.1:11600",
+    "numCtx": 8192,
+    "numGpu": 999,
+    "chatOptions": {
+      "temperature": 1,
+      "top_p": 1,
+      "top_k": 40,
+      "presence_penalty": 1.5
+    }
+  },
+  "eye": {
+    "intervalMs": 15000
+  },
+  "tts": {
+    "proxyPort": 8089,
+    "upstream": "http://127.0.0.1:8088",
+    "seed": 42,
+    "voice": "example",
+    "loraAdapter": "<local-path>"
+  },
+  "cloud": {
+    "model": "your-cloud-model"
+  },
+  "access": {
+    "mode": "safe"
+  },
+  "critic": {
+    "enabled": false,
+    "model": "your-cloud-model",
+    "timeoutMs": 5000
+  },
+  "allowRoots": [
+    "<workspace>"
+  ]
+}

@@ -1,0 +1,980 @@
+{
+ "at": "2026-10-28T22:49:37",
+ "backend": "llamacpp",
+ "endpoint": "http://127.0.0.1:11600",
+ "width": 0,
+ "prompt": "在截图里找出「{text}」，返回它中心的坐标。只输出 JSON：{{\"x\":数字,\"y\":数字}}。坐标是归一化到千分比的整数：画面左上角对应最小值，右下角对应最大值。找不到就只输出 {{}}。",
+ "metrics": {
+  "overall": {
+   "acc": 0.4048,
+   "hit": 17,
+   "total": 42
+  }
+ },
+ "avg_sec": 4.79,
+ "details": [
+  {
+   "app": "autocad",
+   "text": "Hand-draw cloud line",
+   "ok": true,
+   "raw": "{\"x\": 33, \"y\": 267}",
+   "coord": [
+    33.0,
+    267.0
+   ],
+   "pixel": [
+    126.72,
+    288.36
+   ],
+   "bbox": [
+    91,
+    278,
+    172,
+    310
+   ],
+   "sec": 5.29,
+   "prompt_n": 4148,
+   "prompt_ms": 4291.356
+  },
+  {
+   "app": "autocad",
+   "text": "Insert Block",
+   "ok": false,
+   "raw": "{\"x\": 824, \"y\": 55}",
+   "coord": [
+    824.0,
+    55.0
+   ],
+   "pixel": [
+    3164.16,
+    59.4
+   ],
+   "bbox": [
+    4,
+    64,
+    40,
+    132
+   ],
+   "sec": 4.88,
+   "prompt_n": 4145,
+   "prompt_ms": 4134.814
+  },
+  {
+   "app": "autocad",
+   "text": "Stretch",
+   "ok": false,
+   "raw": "{\"x\": 62, \"y\": 93}",
+   "coord": [
+    62.0,
+    93.0
+   ],
+   "pixel": [
+    238.07999999999998,
+    100.44
+   ],
+   "bbox": [
+    0,
+    115,
+    62,
+    144
+   ],
+   "sec": 4.74,
+   "prompt_n": 4144,
+   "prompt_ms": 4061.225
+  },
+  {
+   "app": "autocad",
+   "text": "Specify geometric tolerances.",
+   "ok": false,
+   "raw": "{\"x\": 348, \"y\": 438}",
+   "coord": [
+    348.0,
+    438.0
+   ],
+   "pixel": [
+    1336.32,
+    473.04
+   ],
+   "bbox": [
+    277,
+    74,
+    314,
+    92
+   ],
+   "sec": 4.78,
+   "prompt_n": 4148,
+   "prompt_ms": 4060.687
+  },
+  {
+   "app": "autocad",
+   "text": "cut",
+   "ok": false,
+   "raw": "{\"x\": 518, \"y\": 47}",
+   "coord": [
+    518.0,
+    47.0
+   ],
+   "pixel": [
+    1989.1200000000001,
+    50.76
+   ],
+   "bbox": [
+    192,
+    69,
+    211,
+    92
+   ],
+   "sec": 4.89,
+   "prompt_n": 4144,
+   "prompt_ms": 4103.695
+  },
+  {
+   "app": "autocad",
+   "text": "Draw the centerline.",
+   "ok": false,
+   "raw": "{\"x\": 400, \"y\": 500}",
+   "coord": [
+    400.0,
+    500.0
+   ],
+   "pixel": [
+    1536.0,
+    540.0
+   ],
+   "bbox": [
+    213,
+    98,
+    376,
+    132
+   ],
+   "sec": 4.93,
+   "prompt_n": 4148,
+   "prompt_ms": 4157.998
+  },
+  {
+   "app": "blender",
+   "text": "Change position along Y axis using text input",
+   "ok": true,
+   "raw": "{\"x\": 408, \"y\": 758}",
+   "coord": [
+    408.0,
+    758.0
+   ],
+   "pixel": [
+    1044.48,
+    1091.52
+   ],
+   "bbox": [
+    1020,
+    1088,
+    1146,
+    1114
+   ],
+   "sec": 4.31,
+   "prompt_n": 3671,
+   "prompt_ms": 3541.864
+  },
+  {
+   "app": "blender",
+   "text": "Construct a UV sphere mesh.",
+   "ok": false,
+   "raw": "{\"x\": 227, \"y\": 127}",
+   "coord": [
+    227.0,
+    127.0
+   ],
+   "pixel": [
+    581.12,
+    182.88
+   ],
+   "bbox": [
+    417,
+    132,
+    576,
+    152
+   ],
+   "sec": 4.21,
+   "prompt_n": 3669,
+   "prompt_ms": 3517.199
+  },
+  {
+   "app": "blender",
+   "text": "Transform the size of x axis.",
+   "ok": false,
+   "raw": "{\"x\": 653, \"y\": 84}",
+   "coord": [
+    653.0,
+    84.0
+   ],
+   "pixel": [
+    1671.68,
+    120.96000000000001
+   ],
+   "bbox": [
+    1631,
+    426,
+    1796,
+    444
+   ],
+   "sec": 4.9,
+   "prompt_n": 3670,
+   "prompt_ms": 4084.135
+  },
+  {
+   "app": "blender",
+   "text": "Generate a reference to geometry at each of the input points, without duplicating its underlying data.",
+   "ok": false,
+   "raw": "{\"x\": 587, \"y\": 632}",
+   "coord": [
+    587.0,
+    632.0
+   ],
+   "pixel": [
+    1502.7199999999998,
+    910.08
+   ],
+   "bbox": [
+    1337,
+    867,
+    1512,
+    891
+   ],
+   "sec": 5.37,
+   "prompt_n": 3682,
+   "prompt_ms": 3576.196
+  },
+  {
+   "app": "blender",
+   "text": "Modify the TexturePaint strength",
+   "ok": true,
+   "raw": "{\"x\": 627, \"y\": 58}",
+   "coord": [
+    627.0,
+    58.0
+   ],
+   "pixel": [
+    1605.12,
+    83.52000000000001
+   ],
+   "bbox": [
+    1524,
+    80,
+    1660,
+    97
+   ],
+   "sec": 4.34,
+   "prompt_n": 3668,
+   "prompt_ms": 3582.821
+  },
+  {
+   "app": "blender",
+   "text": "connect Math node to the Density Factor node.",
+   "ok": false,
+   "raw": "{\"x\": 387, \"y\": 783}",
+   "coord": [
+    387.0,
+    783.0
+   ],
+   "pixel": [
+    990.72,
+    1127.52
+   ],
+   "bbox": [
+    892,
+    1119,
+    911,
+    1140
+   ],
+   "sec": 4.23,
+   "prompt_n": 3672,
+   "prompt_ms": 3564.288
+  },
+  {
+   "app": "photoshop",
+   "text": "change to shape mode",
+   "ok": false,
+   "raw": "{\"x\": 150, \"y\": 26}",
+   "coord": [
+    150.0,
+    26.0
+   ],
+   "pixel": [
+    384.0,
+    37.44
+   ],
+   "bbox": [
+    109,
+    50,
+    179,
+    72
+   ],
+   "sec": 4.13,
+   "prompt_n": 3667,
+   "prompt_ms": 3459.854
+  },
+  {
+   "app": "photoshop",
+   "text": "select gradient tool",
+   "ok": true,
+   "raw": "{\"x\": 6, \"y\": 282}",
+   "coord": [
+    6.0,
+    282.0
+   ],
+   "pixel": [
+    15.36,
+    406.08
+   ],
+   "bbox": [
+    4,
+    403,
+    37,
+    428
+   ],
+   "sec": 4.27,
+   "prompt_n": 3666,
+   "prompt_ms": 3469.067
+  },
+  {
+   "app": "photoshop",
+   "text": "select the layer menu",
+   "ok": false,
+   "raw": "{\"x\": 57, \"y\": 26}",
+   "coord": [
+    57.0,
+    26.0
+   ],
+   "pixel": [
+    145.92000000000002,
+    37.44
+   ],
+   "bbox": [
+    138,
+    2,
+    173,
+    21
+   ],
+   "sec": 4.22,
+   "prompt_n": 3666,
+   "prompt_ms": 3572.067
+  },
+  {
+   "app": "photoshop",
+   "text": "select the moving tool",
+   "ok": false,
+   "raw": "{\"x\": 8, \"y\": 128}",
+   "coord": [
+    8.0,
+    128.0
+   ],
+   "pixel": [
+    20.48,
+    184.32
+   ],
+   "bbox": [
+    6,
+    89,
+    32,
+    113
+   ],
+   "sec": 5.48,
+   "prompt_n": 3665,
+   "prompt_ms": 4732.67
+  },
+  {
+   "app": "photoshop",
+   "text": "select \"clone stamp\" tool",
+   "ok": false,
+   "raw": "{\"x\": 6, \"y\": 252}",
+   "coord": [
+    6.0,
+    252.0
+   ],
+   "pixel": [
+    15.36,
+    362.88
+   ],
+   "bbox": [
+    4,
+    323,
+    35,
+    348
+   ],
+   "sec": 4.49,
+   "prompt_n": 3668,
+   "prompt_ms": 3600.876
+  },
+  {
+   "app": "photoshop",
+   "text": "adjust the R value",
+   "ok": true,
+   "raw": "{\"x\": 532, \"y\": 413}",
+   "coord": [
+    532.0,
+    413.0
+   ],
+   "pixel": [
+    1361.92,
+    594.7199999999999
+   ],
+   "bbox": [
+    1360,
+    583,
+    1393,
+    606
+   ],
+   "sec": 4.16,
+   "prompt_n": 3667,
+   "prompt_ms": 3527.345
+  },
+  {
+   "app": "powerpoint",
+   "text": "Change the font color to yellow",
+   "ok": false,
+   "raw": "{\"x\": 808, \"y\": 688}",
+   "coord": [
+    808.0,
+    688.0
+   ],
+   "pixel": [
+    2327.04,
+    1238.3999999999999
+   ],
+   "bbox": [
+    2341,
+    1238,
+    2353,
+    1250
+   ],
+   "sec": 4.97,
+   "prompt_n": 4069,
+   "prompt_ms": 4180.166
+  },
+  {
+   "app": "powerpoint",
+   "text": "Und",
+   "ok": false,
+   "raw": "{}",
+   "coord": null,
+   "pixel": [
+    null,
+    null
+   ],
+   "bbox": [
+    45,
+    5,
+    80,
+    30
+   ],
+   "sec": 4.72,
+   "prompt_n": 4064,
+   "prompt_ms": 4206.876
+  },
+  {
+   "app": "powerpoint",
+   "text": "Select objects",
+   "ok": true,
+   "raw": "{\"x\": 799, \"y\": 389}",
+   "coord": [
+    799.0,
+    389.0
+   ],
+   "pixel": [
+    2301.1200000000003,
+    700.2
+   ],
+   "bbox": [
+    2252,
+    693,
+    2388,
+    716
+   ],
+   "sec": 5.02,
+   "prompt_n": 4065,
+   "prompt_ms": 4144.179
+  },
+  {
+   "app": "powerpoint",
+   "text": "Save as picture",
+   "ok": true,
+   "raw": "{\"x\": 814, \"y\": 722}",
+   "coord": [
+    814.0,
+    722.0
+   ],
+   "pixel": [
+    2344.3199999999997,
+    1299.6
+   ],
+   "bbox": [
+    2279,
+    1290,
+    2496,
+    1314
+   ],
+   "sec": 4.94,
+   "prompt_n": 4066,
+   "prompt_ms": 4068.525
+  },
+  {
+   "app": "powerpoint",
+   "text": "Increase font size",
+   "ok": false,
+   "raw": "{\"x\": 283, \"y\": 133}",
+   "coord": [
+    283.0,
+    133.0
+   ],
+   "pixel": [
+    815.04,
+    239.4
+   ],
+   "bbox": [
+    821,
+    229,
+    838,
+    249
+   ],
+   "sec": 4.88,
+   "prompt_n": 4066,
+   "prompt_ms": 4047.022
+  },
+  {
+   "app": "powerpoint",
+   "text": "Insert screen recording",
+   "ok": true,
+   "raw": "{\"x\": 513, \"y\": 52}",
+   "coord": [
+    513.0,
+    52.0
+   ],
+   "pixel": [
+    1477.44,
+    93.6
+   ],
+   "bbox": [
+    1451,
+    67,
+    1507,
+    138
+   ],
+   "sec": 4.94,
+   "prompt_n": 4066,
+   "prompt_ms": 4181.386
+  },
+  {
+   "app": "vscode",
+   "text": "Refresh the file explorer.",
+   "ok": true,
+   "raw": "{\"x\": 187, \"y\": 117}",
+   "coord": [
+    187.0,
+    117.0
+   ],
+   "pixel": [
+    478.72,
+    194.68800000000002
+   ],
+   "bbox": [
+    473,
+    183,
+    503,
+    219
+   ],
+   "sec": 5.28,
+   "prompt_n": 4097,
+   "prompt_ms": 4446.406
+  },
+  {
+   "app": "vscode",
+   "text": "The font size is too small. I want to make it bigger.",
+   "ok": false,
+   "raw": "{\"x\": 500, \"y\": 500}",
+   "coord": [
+    500.0,
+    500.0
+   ],
+   "pixel": [
+    1280.0,
+    832.0
+   ],
+   "bbox": [
+    959,
+    549,
+    1244,
+    582
+   ],
+   "sec": 5.03,
+   "prompt_n": 4106,
+   "prompt_ms": 4176.494
+  },
+  {
+   "app": "vscode",
+   "text": "Set VSCode theme.",
+   "ok": true,
+   "raw": "{\"x\": 43, \"y\": 943}",
+   "coord": [
+    43.0,
+    943.0
+   ],
+   "pixel": [
+    110.07999999999998,
+    1569.1519999999998
+   ],
+   "bbox": [
+    70,
+    1565,
+    331,
+    1587
+   ],
+   "sec": 4.93,
+   "prompt_n": 4097,
+   "prompt_ms": 4107.294
+  },
+  {
+   "app": "vscode",
+   "text": "Open a terminal in vscode.",
+   "ok": true,
+   "raw": "{\"x\": 178, \"y\": 45}",
+   "coord": [
+    178.0,
+    45.0
+   ],
+   "pixel": [
+    455.67999999999995,
+    74.88
+   ],
+   "bbox": [
+    394,
+    67,
+    654,
+    90
+   ],
+   "sec": 4.88,
+   "prompt_n": 4098,
+   "prompt_ms": 4108.427
+  },
+  {
+   "app": "vscode",
+   "text": "Publish this folder to Github.",
+   "ok": true,
+   "raw": "{\"x\": 112, \"y\": 362}",
+   "coord": [
+    112.0,
+    362.0
+   ],
+   "pixel": [
+    286.72,
+    602.3679999999999
+   ],
+   "bbox": [
+    99,
+    584,
+    445,
+    629
+   ],
+   "sec": 4.91,
+   "prompt_n": 4098,
+   "prompt_ms": 4079.863
+  },
+  {
+   "app": "vscode",
+   "text": "open remote ssh connection tab",
+   "ok": false,
+   "raw": "{\"x\": 500, \"y\": 374}",
+   "coord": [
+    500.0,
+    374.0
+   ],
+   "pixel": [
+    1728.0,
+    835.516
+   ],
+   "bbox": [
+    2289,
+    1545,
+    2320,
+    1575
+   ],
+   "sec": 5.3,
+   "prompt_n": 4097,
+   "prompt_ms": 4261.847
+  },
+  {
+   "app": "windows_common",
+   "text": "empty recycle bin",
+   "ok": true,
+   "raw": "{\"x\": 529, \"y\": 103}",
+   "coord": [
+    529.0,
+    103.0
+   ],
+   "pixel": [
+    2708.48,
+    148.32
+   ],
+   "bbox": [
+    2626,
+    138,
+    2880,
+    163
+   ],
+   "sec": 5.0,
+   "prompt_n": 4026,
+   "prompt_ms": 4167.137
+  },
+  {
+   "app": "windows_common",
+   "text": "delete file or folder",
+   "ok": true,
+   "raw": "{\"x\": 143, \"y\": 463}",
+   "coord": [
+    143.0,
+    463.0
+   ],
+   "pixel": [
+    549.12,
+    1000.08
+   ],
+   "bbox": [
+    528,
+    980,
+    564,
+    1013
+   ],
+   "sec": 5.29,
+   "prompt_n": 4147,
+   "prompt_ms": 4327.123
+  },
+  {
+   "app": "windows_common",
+   "text": "open wlan detail",
+   "ok": false,
+   "raw": "{\"x\": 914, \"y\": 835}",
+   "coord": [
+    914.0,
+    835.0
+   ],
+   "pixel": [
+    3509.76,
+    1803.6
+   ],
+   "bbox": [
+    3542,
+    1790,
+    3588,
+    1841
+   ],
+   "sec": 5.09,
+   "prompt_n": 4146,
+   "prompt_ms": 4153.554
+  },
+  {
+   "app": "windows_common",
+   "text": "show touch keyboard",
+   "ok": false,
+   "raw": "{\"x\": 0, \"y\": 0}",
+   "coord": [
+    0.0,
+    0.0
+   ],
+   "pixel": [
+    0.0,
+    0.0
+   ],
+   "bbox": [
+    3594,
+    2115,
+    3623,
+    2156
+   ],
+   "sec": 5.1,
+   "prompt_n": 4146,
+   "prompt_ms": 4170.75
+  },
+  {
+   "app": "windows_common",
+   "text": "display items by using large thumbnails",
+   "ok": false,
+   "raw": "{\"x\": 178, \"y\": 474}",
+   "coord": [
+    178.0,
+    474.0
+   ],
+   "pixel": [
+    683.52,
+    1023.8399999999999
+   ],
+   "bbox": [
+    2252,
+    2002,
+    2274,
+    2024
+   ],
+   "sec": 5.07,
+   "prompt_n": 4149,
+   "prompt_ms": 4143.985
+  },
+  {
+   "app": "windows_common",
+   "text": "enter settings",
+   "ok": false,
+   "raw": "{\"x\": 486, \"y\": 750}",
+   "coord": [
+    486.0,
+    750.0
+   ],
+   "pixel": [
+    1866.24,
+    1620.0
+   ],
+   "bbox": [
+    2114,
+    2049,
+    2141,
+    2086
+   ],
+   "sec": 5.41,
+   "prompt_n": 4145,
+   "prompt_ms": 4154.293
+  },
+  {
+   "app": "word",
+   "text": "create a new list in word",
+   "ok": true,
+   "raw": "{\"x\": 263, \"y\": 167}",
+   "coord": [
+    263.0,
+    167.0
+   ],
+   "pixel": [
+    673.28,
+    240.48000000000002
+   ],
+   "bbox": [
+    612,
+    228,
+    885,
+    254
+   ],
+   "sec": 4.56,
+   "prompt_n": 3669,
+   "prompt_ms": 3717.929
+  },
+  {
+   "app": "word",
+   "text": "the pictures inserting function in word",
+   "ok": true,
+   "raw": "{\"x\": 250, \"y\": 146}",
+   "coord": [
+    250.0,
+    146.0
+   ],
+   "pixel": [
+    640.0,
+    210.23999999999998
+   ],
+   "bbox": [
+    619,
+    190,
+    674,
+    246
+   ],
+   "sec": 4.29,
+   "prompt_n": 3669,
+   "prompt_ms": 3526.476
+  },
+  {
+   "app": "word",
+   "text": "adjust the paragraph alignment in word",
+   "ok": false,
+   "raw": "{\"x\": 500, \"y\": 212}",
+   "coord": [
+    500.0,
+    212.0
+   ],
+   "pixel": [
+    1280.0,
+    305.28
+   ],
+   "bbox": [
+    1133,
+    293,
+    1234,
+    320
+   ],
+   "sec": 4.56,
+   "prompt_n": 3669,
+   "prompt_ms": 3612.638
+  },
+  {
+   "app": "word",
+   "text": "keyboard shortcut",
+   "ok": true,
+   "raw": "{\"x\": 470, \"y\": 398}",
+   "coord": [
+    470.0,
+    398.0
+   ],
+   "pixel": [
+    1203.1999999999998,
+    573.12
+   ],
+   "bbox": [
+    1135,
+    572,
+    1282,
+    598
+   ],
+   "sec": 4.39,
+   "prompt_n": 3665,
+   "prompt_ms": 3567.817
+  },
+  {
+   "app": "word",
+   "text": "add the picture as the watermark in word",
+   "ok": false,
+   "raw": "{\"x\": 420, \"y\": 243}",
+   "coord": [
+    420.0,
+    243.0
+   ],
+   "pixel": [
+    1075.2,
+    349.92
+   ],
+   "bbox": [
+    952,
+    312,
+    1025,
+    336
+   ],
+   "sec": 4.42,
+   "prompt_n": 3671,
+   "prompt_ms": 3497.503
+  },
+  {
+   "app": "word",
+   "text": "insert picture of smart art no.14 in word",
+   "ok": false,
+   "raw": "{\"x\": 500, \"y\": 500}",
+   "coord": [
+    500.0,
+    500.0
+   ],
+   "pixel": [
+    1280.0,
+    720.0
+   ],
+   "bbox": [
+    1317,
+    511,
+    1398,
+    567
+   ],
+   "sec": 4.42,
+   "prompt_n": 3674,
+   "prompt_ms": 3542.576
+  }
+ ]
+}

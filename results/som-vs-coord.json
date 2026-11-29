@@ -1,0 +1,195 @@
+{
+ "at": "2026-10-29T11:01:07",
+ "width": 1920,
+ "n": 30,
+ "A": {
+  "hit": 21,
+  "ms": 64.75842618942261
+ },
+ "B": {
+  "hit": 9,
+  "ms": 74.81954312324524
+ },
+ "detail": [
+  {
+   "text": "设置",
+   "kind": "button",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "保存",
+   "kind": "icon",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "导出",
+   "kind": "button",
+   "A": true,
+   "B": true
+  },
+  {
+   "text": "新建",
+   "kind": "menuitem",
+   "A": false,
+   "B": false
+  },
+  {
+   "text": "刷新",
+   "kind": "button",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "搜索",
+   "kind": "button",
+   "A": true,
+   "B": true
+  },
+  {
+   "text": "上传",
+   "kind": "menuitem",
+   "A": false,
+   "B": false
+  },
+  {
+   "text": "分享",
+   "kind": "icon",
+   "A": false,
+   "B": true
+  },
+  {
+   "text": "撤销",
+   "kind": "menuitem",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "重做",
+   "kind": "icon",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "设置",
+   "kind": "button",
+   "A": true,
+   "B": true
+  },
+  {
+   "text": "保存",
+   "kind": "icon",
+   "A": false,
+   "B": false
+  },
+  {
+   "text": "导出",
+   "kind": "menuitem",
+   "A": false,
+   "B": true
+  },
+  {
+   "text": "新建",
+   "kind": "icon",
+   "A": false,
+   "B": true
+  },
+  {
+   "text": "刷新",
+   "kind": "button",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "搜索",
+   "kind": "menuitem",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "上传",
+   "kind": "button",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "分享",
+   "kind": "menuitem",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "撤销",
+   "kind": "icon",
+   "A": false,
+   "B": false
+  },
+  {
+   "text": "重做",
+   "kind": "button",
+   "A": false,
+   "B": false
+  },
+  {
+   "text": "设置",
+   "kind": "icon",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "保存",
+   "kind": "button",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "导出",
+   "kind": "menuitem",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "新建",
+   "kind": "menuitem",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "刷新",
+   "kind": "menuitem",
+   "A": true,
+   "B": true
+  },
+  {
+   "text": "搜索",
+   "kind": "button",
+   "A": true,
+   "B": true
+  },
+  {
+   "text": "上传",
+   "kind": "icon",
+   "A": false,
+   "B": false
+  },
+  {
+   "text": "分享",
+   "kind": "icon",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "撤销",
+   "kind": "button",
+   "A": true,
+   "B": false
+  },
+  {
+   "text": "重做",
+   "kind": "button",
+   "A": true,
+   "B": true
+  }
+ ]
+}

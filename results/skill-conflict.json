@@ -1,0 +1,55 @@
+{
+ "at": "2026-10-29T03:16:57.446Z",
+ "smallOk": 7,
+ "allOk": 8,
+ "rows": [
+  {
+   "ask": "帮我把这个 PDF 里的表格转成文字",
+   "want": "pdf",
+   "small": "pdf",
+   "all": "pdf"
+  },
+  {
+   "ask": "这份 Word 文档我想改一下格式",
+   "want": "docx",
+   "small": "docx",
+   "all": "docx"
+  },
+  {
+   "ask": "这个 Excel 表的公式算错了",
+   "want": "xlsx",
+   "small": "xlsx",
+   "all": "xlsx"
+  },
+  {
+   "ask": "给我做一份演示文稿",
+   "want": "pptx",
+   "small": "pptx",
+   "all": "pptx"
+  },
+  {
+   "ask": "帮我设计一张海报的版式",
+   "want": "canvas-design",
+   "small": "frontend-design",
+   "all": "canvas-design"
+  },
+  {
+   "ask": "这个网页的界面怎么排版更好看",
+   "want": "frontend-design",
+   "small": "frontend-design",
+   "all": "frontend-design"
+  },
+  {
+   "ask": "帮我测一下这个网页能不能正常用",
+   "want": "webapp-testing",
+   "small": "webapp-testing",
+   "all": "webapp-testing"
+  },
+  {
+   "ask": "我们产品的品牌色规范该怎么定",
+   "want": "brand-guidelines",
+   "small": "brand-guidelines",
+   "all": "brand-guidelines"
+  }
+ ]
+}

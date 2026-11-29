@@ -1,0 +1,26 @@
+:root { color-scheme: dark; --bg: #12141a; --card: #1b1e27; --line: #2b3040; --text: #e6e8ee; --dim: #8b93a7; --on: #4ac27a; --off: #6b7280; --warn: #d9a441; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 28px; background: var(--bg); color: var(--text); font: 15px/1.6 "Segoe UI", "Microsoft YaHei", sans-serif; }
+header h1 { margin: 0 0 4px; font-size: 24px; letter-spacing: 1px; }
+.sub { margin: 0 0 10px; color: var(--dim); }
+.cloud { margin: 0 0 22px; color: var(--dim); }
+code { background: #0d0f14; border: 1px solid var(--line); padding: 2px 8px; border-radius: 6px; color: #9fd0ff; }
+.mini { margin-left: 8px; background: #262b38; color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; cursor: pointer; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+.card.on { border-color: #2f5a43; }
+.card.paused { border-color: #4a3f24; }
+.head { display: flex; align-items: center; justify-content: space-between; }
+.head h2 { margin: 0; font-size: 17px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--off); }
+.card.on .dot { background: var(--on); box-shadow: 0 0 8px var(--on); }
+.card.paused .dot { background: var(--warn); }
+.desc { margin: 0; color: var(--dim); font-size: 13px; }
+.meta { margin: 0 0 8px; color: var(--dim); font-size: 12px; }
+button { margin-top: auto; border: 1px solid var(--line); border-radius: 8px; padding: 8px; cursor: pointer; font-size: 14px; }
+button.start { background: #223428; color: #b8f0cd; }
+button.stop { background: #3a2326; color: #f3c1c8; }
+button:disabled { opacity: .55; cursor: default; }
+#flash { margin: 8px 0 0; color: var(--warn); font-size: 13px; min-height: 20px; }
+.loading { color: var(--dim); }
+footer { margin-top: 26px; color: var(--dim); font-size: 12px; }

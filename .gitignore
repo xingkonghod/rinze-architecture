@@ -1,0 +1,48 @@
+# 依赖
+node_modules/
+
+# 运行时数据（对话/记忆/日志/锁）——绝不入库
+shared/
+data/
+memory/
+backup/
+voices/
+out/
+her-workspace/
+safety/vendor/
+safety/data/
+safety/training/
+results/*.samples.csv
+*.log
+*.enc
+*.db
+
+# 音色/模型权重/音频
+*.wav
+*.mp3
+*.flac
+*.safetensors
+*.pt
+*.gguf
+*.onnx
+
+# 备份与缓存
+*.bak
+*.bak2
+*.bak-*
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 本地配置/密钥
+config.json
+.env
+.env.*
+sites.json
+
+# 本地脚本
+rinze-*.cmd
+rinze-*.ps1
+rinze-*.vbs
+clash-node.ps1
+kill-*.bat

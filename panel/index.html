@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>凛世控制台</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>凛世控制台</h1>
+    <p class="sub">分项开关 · 立即生效 · 关闭的服务 keepalive 也不会拉起</p>
+    <p class="cloud">独立云端接口：<code id="cloud-url">http://127.0.0.1:11501/v1</code>
+      <button id="copy" class="mini">复制</button></p>
+  </header>
+  <main id="grid" class="grid"><p class="loading">读取状态中…</p></main>
+  <footer>只监听 127.0.0.1 · 本页不修改 config.json · 数据都在 shared/</footer>
+  <script src="/app.js"></script>
+</body>
+</html>

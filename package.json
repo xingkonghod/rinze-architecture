@@ -1,0 +1,13 @@
+{
+  "name": "rinze-desktop",
+  "version": "0.1.0",
+  "description": "杜野凛世 桌面陪伴程序（本地 / 私有）",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\" && node scripts/check-changelog.js",
+    "score": "node scripts/score-patch.js",
+    "safety": "node safety/run-eval.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "private": true
+}

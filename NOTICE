@@ -1,0 +1,16 @@
+Rinze — third-party notices
+=================================
+
+This repository contains only the project's own framework, docs, tests and safety harness.
+It does NOT include any voice model, reference audio, training data, persona of any existing
+character, personal memory, game assets, or third-party Skills copies.
+
+External projects referenced (not bundled):
+- AIRI (Live2D / Electron frontend) — see upstream repository for license.
+- Irodori TTS Server — Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+- llama.cpp — MIT License.
+- Qwen3-VL models — see model card/license of the model distribution.
+- faster-whisper / CTranslate2 — MIT / Apache-2.0 (see upstream).
+- speechbrain ECAPA speaker embedding — Apache-2.0 (see upstream).
+
+If you redistribute this repository, keep this NOTICE and the LICENSE file.
